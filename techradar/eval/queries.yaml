@@ -1,0 +1,82 @@
+queries:
+  - id: q001
+    query: "voltage stability control in power grids"
+    bucket: research
+    relevant_keywords:
+      - voltage
+      - stability
+      - control
+      - power grid
+
+  - id: q002
+    query: "FERC order distributed energy resources interconnection"
+    bucket: regulatory
+    relevant_keywords:
+      - FERC
+      - distributed energy
+      - interconnection
+
+  - id: q003
+    query: "transformer architecture energy efficiency datacenter"
+    bucket: research
+    relevant_keywords:
+      - transformer
+      - energy efficiency
+      - datacenter
+
+  - id: q004
+    query: "NERC reliability standards CIP cybersecurity"
+    bucket: regulatory
+    relevant_keywords:
+      - NERC
+      - reliability
+      - cybersecurity
+      - CIP
+
+  - id: q005
+    query: "open source tools grid simulation python"
+    bucket: practitioner
+    relevant_keywords:
+      - grid simulation
+      - python
+      - open source
+
+  - id: q006
+    query: "reinforcement learning demand response optimization"
+    bucket: research
+    relevant_keywords:
+      - reinforcement learning
+      - demand response
+      - optimization
+
+  - id: q007
+    query: "battery storage frequency regulation ancillary services"
+    bucket: research
+    relevant_keywords:
+      - battery
+      - frequency regulation
+      - ancillary services
+
+  - id: q008
+    query: "IEA net zero emissions energy transition"
+    bucket: regulatory
+    relevant_keywords:
+      - IEA
+      - net zero
+      - energy transition
+
+  - id: q009
+    query: "GPU cluster power consumption inference workloads"
+    bucket: research
+    relevant_keywords:
+      - GPU
+      - power consumption
+      - inference
+
+  - id: q010
+    query: "smart grid communication protocols interoperability"
+    bucket: practitioner
+    relevant_keywords:
+      - smart grid
+      - communication
+      - interoperability

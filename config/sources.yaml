@@ -1,0 +1,41 @@
+sources:
+  arxiv_power_systems:
+    bucket: research
+    type: arxiv
+    categories:
+      - eess.SY
+      - eess.SP
+      - cs.AI
+      - cs.LG
+      - cs.DC
+      - cs.AR
+      - cs.NI
+      - physics.app-ph
+    max_results_per_run: 500
+    update_cadence: daily
+    backfill_from: "2020-01-01"
+
+  osti:
+    bucket: research
+    type: osti
+    query: "energy systems grid control datacenter"
+    max_results_per_run: 200
+    update_cadence: weekly
+    backfill_from: "2020-01-01"
+
+  ferc:
+    bucket: regulatory
+    type: ferc
+    update_cadence: weekly
+    backfill_from: "2020-01-01"
+
+  github_energy:
+    bucket: practitioner
+    type: github
+    topics:
+      - energy-systems
+      - power-grid
+      - smart-grid
+      - grid-optimization
+    max_results_per_run: 100
+    update_cadence: weekly

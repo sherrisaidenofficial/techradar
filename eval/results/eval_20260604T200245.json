@@ -1,0 +1,123 @@
+{
+  "ran_at": "2026-06-04T20:02:45.674248+00:00",
+  "retrieval_eval": {
+    "metric": "retrieval_precision_at_5",
+    "average": 0.5,
+    "per_query": [
+      {
+        "query_id": "q001",
+        "query": "voltage stability control in power grids",
+        "bucket": "research",
+        "precision_at_5": 0.8,
+        "retrieved_count": 5,
+        "top_sources": [
+          "arxiv",
+          "arxiv",
+          "arxiv"
+        ]
+      },
+      {
+        "query_id": "q002",
+        "query": "FERC order distributed energy resources interconnection",
+        "bucket": "regulatory",
+        "precision_at_5": 0.0,
+        "retrieved_count": 0,
+        "top_sources": []
+      },
+      {
+        "query_id": "q003",
+        "query": "transformer architecture energy efficiency datacenter",
+        "bucket": "research",
+        "precision_at_5": 0.6,
+        "retrieved_count": 5,
+        "top_sources": [
+          "arxiv",
+          "arxiv",
+          "arxiv"
+        ]
+      },
+      {
+        "query_id": "q004",
+        "query": "NERC reliability standards CIP cybersecurity",
+        "bucket": "regulatory",
+        "precision_at_5": 0.0,
+        "retrieved_count": 0,
+        "top_sources": []
+      },
+      {
+        "query_id": "q005",
+        "query": "open source tools grid simulation python",
+        "bucket": "practitioner",
+        "precision_at_5": 0.2,
+        "retrieved_count": 5,
+        "top_sources": [
+          "github",
+          "github",
+          "github"
+        ]
+      },
+      {
+        "query_id": "q006",
+        "query": "reinforcement learning demand response optimization",
+        "bucket": "research",
+        "precision_at_5": 1.0,
+        "retrieved_count": 5,
+        "top_sources": [
+          "arxiv",
+          "arxiv",
+          "arxiv"
+        ]
+      },
+      {
+        "query_id": "q007",
+        "query": "battery storage frequency regulation ancillary services",
+        "bucket": "research",
+        "precision_at_5": 0.8,
+        "retrieved_count": 5,
+        "top_sources": [
+          "arxiv",
+          "arxiv",
+          "arxiv"
+        ]
+      },
+      {
+        "query_id": "q008",
+        "query": "IEA net zero emissions energy transition",
+        "bucket": "regulatory",
+        "precision_at_5": 0.0,
+        "retrieved_count": 0,
+        "top_sources": []
+      },
+      {
+        "query_id": "q009",
+        "query": "GPU cluster power consumption inference workloads",
+        "bucket": "research",
+        "precision_at_5": 0.8,
+        "retrieved_count": 5,
+        "top_sources": [
+          "arxiv",
+          "arxiv",
+          "arxiv"
+        ]
+      },
+      {
+        "query_id": "q010",
+        "query": "smart grid communication protocols interoperability",
+        "bucket": "practitioner",
+        "precision_at_5": 0.8,
+        "retrieved_count": 5,
+        "top_sources": [
+          "github",
+          "github",
+          "github"
+        ]
+      }
+    ]
+  },
+  "stale_eval": {
+    "metric": "stale_citation_rate",
+    "rate": 0.0,
+    "interpretation": "Fraction of stale evidence items that were not explicitly flagged as stale. Acceptable (0.0%)."
+  },
+  "agent_briefs_evaluated": 9
+}
